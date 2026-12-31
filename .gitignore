@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+run/
+out/
+
+# Logs
+*.log
+*.err
+build.pid
+
+# OS
+.DS_Store
+Thumbs.db
