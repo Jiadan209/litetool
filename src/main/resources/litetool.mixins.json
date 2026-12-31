@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.litetool.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "plugin": "dev.litetool.mixin.LiteToolMixinPlugin",
+  "client": [
+    "EntityUtilsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

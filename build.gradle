@@ -1,0 +1,57 @@
+plugins {
+    id 'fabric-loom' version '1.17.21'
+    id 'java'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    // 产物名带上 MC 版本，多版本构建时互不覆盖：litetool-1.21.8-1.0.0.jar
+    archivesName = "${project.archives_base_name}-${project.minecraft_version}"
+}
+
+repositories {
+    maven {
+        name = 'Modrinth'
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+    maven {
+        name = 'masa'
+        url = 'https://masa.dy.fi/maven'
+    }
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+    // MaLiLib：配置界面 / 按键系统
+    modCompileOnly "maven.modrinth:malilib:${project.malilib_version}"
+
+    // Mod Menu：只在编译期需要它的 API 接口，运行时不打包（玩家没装也不影响）
+    modCompileOnly "maven.modrinth:modmenu:${project.modmenu_version}"
+
+    // Litematica 只在运行时通过 Mixin 字符串目标接入，编译期不需要
+}
+
+processResources {
+    inputs.property "version", project.version
+    inputs.property "mc_version", project.minecraft_version
+    filesMatching("fabric.mod.json") {
+        expand "version": project.version, "mc_version": project.minecraft_version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.encoding = "UTF-8"
+    it.options.release = 21
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
