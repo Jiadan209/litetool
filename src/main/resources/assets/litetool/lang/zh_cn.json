@@ -1,0 +1,50 @@
+{
+  "litetool.gui.title.configs": "LiteTool %s",
+  "litetool.gui.tab.general": "通用",
+  "litetool.gui.tab.hotkeys": "快捷键",
+
+  "litetool.config.generic.name.enabled": "启用自定义工具物品",
+  "litetool.config.generic.comment.enabled": "开启后由本模组决定“手持什么物品算投影工具”。\n关闭后恢复使用投影自身配置里的 toolItem。",
+  "litetool.config.generic.name.keepLitematicaTool": "保留投影原工具物品",
+  "litetool.config.generic.comment.keepLitematicaTool": "开启后，没拿自定义物品时仍按投影自己的工具物品判定（比如木棍照常能用）。\n关闭后是纯替换：只有配置里的物品算工具，投影原工具不再生效。",
+  "litetool.config.generic.name.showHudStatus": "显示 HUD 状态面板",
+  "litetool.config.generic.comment.showHudStatus": "在屏幕左上角常驻显示当前激活预设里的工具物品 / 标签；手里拿着的一项会高亮标出。",
+  "litetool.config.generic.name.highlightHeldTool": "高亮手持工具物品",
+  "litetool.config.generic.comment.highlightHeldTool": "手持工具物品时，给快捷栏当前槽位描一圈彩色边框。",
+
+  "litetool.config.generic.name.matchMode": "匹配模式",
+  "litetool.config.generic.comment.matchMode": "判断手持物品与配置条目如何算“相同”：\n仅物品 —— 只看物品本身，忽略耐久 / 附魔 / 组件；\n物品+组件 —— 物品与组件一致（忽略堆叠数量）；\n整栈完全一致 —— 组件、数量、NBT 等全部一致才算命中。",
+  "litetool.config.generic.name.matchMode.item_only": "仅物品",
+  "litetool.config.generic.name.matchMode.components": "物品+组件",
+  "litetool.config.generic.name.matchMode.exact": "整栈完全一致",
+
+  "litetool.config.generic.name.activePreset": "当前激活预设",
+  "litetool.config.generic.comment.activePreset": "三组预设里当前使用的那一组；判定时只读这一组的物品列表。可用快捷键循环切换。",
+  "litetool.config.generic.name.activePreset.preset1": "预设 1",
+  "litetool.config.generic.name.activePreset.preset2": "预设 2",
+  "litetool.config.generic.name.activePreset.preset3": "预设 3",
+
+  "litetool.config.generic.name.preset1": "预设 1 · 工具物品",
+  "litetool.config.generic.comment.preset1": "第一组工具物品列表，可填多个，用逗号、分号或空格分隔。\n普通物品写物品 ID（如 minecraft:stick）；标签以 # 开头（如 #minecraft:axes），标签下任意物品都算工具。",
+  "litetool.config.generic.name.preset2": "预设 2 · 工具物品",
+  "litetool.config.generic.comment.preset2": "第二组工具物品列表，写法同预设 1。",
+  "litetool.config.generic.name.preset3": "预设 3 · 工具物品",
+  "litetool.config.generic.comment.preset3": "第三组工具物品列表，写法同预设 1。",
+
+  "litetool.config.generic.name.openConfigGui": "打开配置界面",
+  "litetool.config.generic.comment.openConfigGui": "打开本模组配置界面的快捷键",
+  "litetool.config.generic.name.setToolItemFromHand": "用主手物品设为工具物品",
+  "litetool.config.generic.comment.setToolItemFromHand": "按下后把主手当前物品加入当前激活预设的工具物品列表（不想手打 ID 时很方便）",
+  "litetool.config.generic.name.toggleEnabled": "一键启停本模组",
+  "litetool.config.generic.comment.toggleEnabled": "按下后切换“启用自定义工具物品”的开关状态，并保存配置。",
+  "litetool.config.generic.name.cyclePreset": "循环切换预设",
+  "litetool.config.generic.comment.cyclePreset": "按下后在三组预设之间向后切换一组，并保存配置。",
+
+  "litetool.hotkeys.category.generic": "投影工具物品 快捷键",
+
+  "litetool.message.hand_empty": "[投影工具物品] 主手是空的",
+  "litetool.message.tool_item_set": "[投影工具物品] 工具物品已设为 %s",
+  "litetool.message.toggle_on": "[投影工具物品] 已启用",
+  "litetool.message.toggle_off": "[投影工具物品] 已停用",
+  "litetool.message.preset_switched": "[投影工具物品] 已切换到 %s"
+}

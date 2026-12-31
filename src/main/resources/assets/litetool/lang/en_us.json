@@ -1,0 +1,50 @@
+{
+  "litetool.gui.title.configs": "LiteTool %s",
+  "litetool.gui.tab.general": "General",
+  "litetool.gui.tab.hotkeys": "Hotkeys",
+
+  "litetool.config.generic.name.enabled": "Enable Custom Tool Item",
+  "litetool.config.generic.comment.enabled": "When enabled, LiteTool decides which held item counts as the Litematica tool.\nWhen disabled, Litematica's own 'toolItem' setting is used again.",
+  "litetool.config.generic.name.keepLitematicaTool": "Keep Litematica Tool Item",
+  "litetool.config.generic.comment.keepLitematicaTool": "When on, holding a non-custom item still falls back to Litematica's own tool item (the stick still works).\nWhen off, this is a pure replacement: only the configured items count as the tool.",
+  "litetool.config.generic.name.showHudStatus": "Show HUD Status Panel",
+  "litetool.config.generic.comment.showHudStatus": "Constantly list the tool items / tags of the active preset in the top-left corner; the one currently held is highlighted.",
+  "litetool.config.generic.name.highlightHeldTool": "Highlight Held Tool",
+  "litetool.config.generic.comment.highlightHeldTool": "When holding a tool item, draw a colored outline around the selected hotbar slot.",
+
+  "litetool.config.generic.name.matchMode": "Match Mode",
+  "litetool.config.generic.comment.matchMode": "How strictly a held item must match a configured entry:\nItem only — ignore durability, enchantments and components;\nItem + Components — same item and components (stack count ignored);\nExact stack — components, count and NBT must all match.",
+  "litetool.config.generic.name.matchMode.item_only": "Item only",
+  "litetool.config.generic.name.matchMode.components": "Item + Components",
+  "litetool.config.generic.name.matchMode.exact": "Exact Stack",
+
+  "litetool.config.generic.name.activePreset": "Active Preset",
+  "litetool.config.generic.comment.activePreset": "Which of the three presets is currently used; only this preset's item list is checked. Switch it with the cycle hotkey.",
+  "litetool.config.generic.name.activePreset.preset1": "Preset 1",
+  "litetool.config.generic.name.activePreset.preset2": "Preset 2",
+  "litetool.config.generic.name.activePreset.preset3": "Preset 3",
+
+  "litetool.config.generic.name.preset1": "Preset 1 · Tool Items",
+  "litetool.config.generic.comment.preset1": "First tool item list. Separate several entries with commas, semicolons or spaces.\nUse an item ID (e.g. minecraft:stick) or a tag prefixed with # (e.g. #minecraft:axes); any item in the tag counts.",
+  "litetool.config.generic.name.preset2": "Preset 2 · Tool Items",
+  "litetool.config.generic.comment.preset2": "Second tool item list, same syntax as preset 1.",
+  "litetool.config.generic.name.preset3": "Preset 3 · Tool Items",
+  "litetool.config.generic.comment.preset3": "Third tool item list, same syntax as preset 1.",
+
+  "litetool.config.generic.name.openConfigGui": "Open Config GUI",
+  "litetool.config.generic.comment.openConfigGui": "Hotkey to open this mod's config screen",
+  "litetool.config.generic.name.setToolItemFromHand": "Set Tool Item From Main Hand",
+  "litetool.config.generic.comment.setToolItemFromHand": "Hotkey that adds the held main-hand item to the active preset's tool item list",
+  "litetool.config.generic.name.toggleEnabled": "Toggle Mod On/Off",
+  "litetool.config.generic.comment.toggleEnabled": "Hotkey that flips the 'Enable Custom Tool Item' switch and saves the config.",
+  "litetool.config.generic.name.cyclePreset": "Cycle Preset",
+  "litetool.config.generic.comment.cyclePreset": "Hotkey that moves to the next of the three presets and saves the config.",
+
+  "litetool.hotkeys.category.generic": "LiteTool Hotkeys",
+
+  "litetool.message.hand_empty": "[LiteTool] Your main hand is empty",
+  "litetool.message.tool_item_set": "[LiteTool] Tool item set to %s",
+  "litetool.message.toggle_on": "[LiteTool] Enabled",
+  "litetool.message.toggle_off": "[LiteTool] Disabled",
+  "litetool.message.preset_switched": "[LiteTool] Switched to %s"
+}
